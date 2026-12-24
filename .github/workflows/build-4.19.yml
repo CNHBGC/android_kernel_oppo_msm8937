@@ -195,7 +195,7 @@ jobs:
               "target": "R9s-bakasu", "label": "R9s (BakaSU + SUSFS)",
               "branch": "bakasu-k4.19",
               "defconfig": "vendor/msm8953-perf_defconfig",
-              "fragments": BASE_FRAGMENTS + " " + COMMON + " " + R9S + " " + BPFC + " " + BAKASU,
+              "fragments": BASE_FRAGMENTS + " " + COMMON + " " + R9S + " " + BPFC + " " + BAKASU + " vendor/oppo-r9s-tuner.config",
               "device_names": "r9s|R9s|16017|16027|msm8953",
               "soc": "MSM8953", "snapdragon": "Snapdragon 625",
               "allow_fail": True,
