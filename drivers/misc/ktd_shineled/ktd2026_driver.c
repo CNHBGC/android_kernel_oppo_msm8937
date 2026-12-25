@@ -138,7 +138,7 @@ static ssize_t Breathled_switch_store(struct device *dev,
 	if (count == 0)
 		return 0;
 
-	if (rec_data[0] == '0') {
+	if (buf[0] == '0') {
 		breath_leds = 0;
 		led_on_off = 0;
 		ktd2xx_led_off();
@@ -146,7 +146,7 @@ static ssize_t Breathled_switch_store(struct device *dev,
 		breath_leds = 1;
 		led_on_off = 1;
 		ktd22xx_lowbattery_breath_leds();
-	} else if (rec_data[0] == '2') {
+	} else if (buf[0] == '2') {
 		breath_leds = 2;
 		led_on_off = 2;
 		ktd22xx_events_breath_leds();
